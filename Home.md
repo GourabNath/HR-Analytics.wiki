@@ -1,0 +1,3 @@
+#Demo
+
+`hist(mtcars$mpg)`
