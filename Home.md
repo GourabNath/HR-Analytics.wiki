@@ -1,3 +1,0 @@
-#Demo
-
-`hist(mtcars$mpg)`
